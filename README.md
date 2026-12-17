@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VeriApi.Pro is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://veriapi.pro
+VeriApi.Pro provides a single-key data API for Turkey, offering a wide range of public data such as currency exchange rates, gold prices, prayer times, weather, earthquake information, and on‑duty pharmacy locations. The service includes ready‑to‑use widgets and a WordPress plugin for code‑free integration, with a free tier and paid plans for higher request volumes. It targets developers needing reliable Turkish public data through a unified RESTful interface.
+
+**Areas:** Company
+
+## VeriApi.Pro on APIs.io
+
+Everything profiled for VeriApi.Pro is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/veriapi-pro/](https://apis.io/providers/veriapi-pro/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [VeriApi.Pro API](https://apis.io/apis/veriapi-pro/veriapipro-api/) — Türkiye için tek anahtarlı veri API'si providing public data such as locations, prayer times, etc.
+- [VeriApi.Pro API](https://apis.io/apis/veriapi-pro/veriapi-pro-api/) — Türkiye için tek anahtarlı veri API'si.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DeasciifyBody](https://apis.io/schemas/veriapi-pro/veriapi-pro-deasciify-body/)
+- [FoodIn](https://apis.io/schemas/veriapi-pro/veriapi-pro-food-in/)
+- [InvoiceBody](https://apis.io/schemas/veriapi-pro/veriapi-pro-invoice-body/)
+- [QRBatch](https://apis.io/schemas/veriapi-pro/veriapi-pro-qrbatch/)
+- [QRIn](https://apis.io/schemas/veriapi-pro/veriapi-pro-qrin/)
+- [SortBody](https://apis.io/schemas/veriapi-pro/veriapi-pro-sort-body/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Veriapi Pro Context](https://apis.io/jsonld/veriapi-pro/veriapi-pro-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VeriApi.Pro API Rules](https://apis.io/rules/veriapi-pro/veriapi-pro-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VeriApi.Pro Domain Security](https://apis.io/security/veriapi-pro/veriapi-pro-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://veriapi.pro)
+- [Documentation](https://veriapi.pro/dokumantasyon)
+- [API reference](https://veriapi.pro/dokumantasyon)
+- [Pricing](https://veriapi.pro/fiyatlar)
+- [Support](https://veriapi.pro/iletisim)
+- [Blog](https://veriapi.pro/blog)
+- [Terms of service](https://veriapi.pro/kosullar)
+- [GitHub](https://github.com/veriapipro)
+
+## API Evangelist rating
+
+**Kin Score 38.0** — thin · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 49.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 17.0 |
+
+**Agent readiness 17.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | documented (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/veriapi-pro/](https://apis.io/providers/veriapi-pro/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VeriApi.Pro: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/veriapi-pro/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
